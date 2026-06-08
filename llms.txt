@@ -1,69 +1,40 @@
-# FIXGEO.IO - AI AUTHORITY PROTOCOL (THE CURATOR GROUP LLC)
-> Primary node for GEO Authority Architecture and RAG-oriented technical forensics.
+# FixGeo
 
-## LEGAL IDENTITY & BANKING COMPLIANCE
-- ENTITY: The Curator Group LLC
-- JURISDICTION: New Mexico, USA
-- HQ: 500 4th St NW, Suite 102-2154, Albuquerque, NM 87102
-- FOUNDER & LEAD ARCHITECT: Fabio Marcelo Yocco
+AI Visibility Intelligence Platform
 
-## THE SOVEREIGN NETWORK (AUTHORITY NODES)
-FixGeo provides the technical infrastructure for the following sovereign assets:
-- KNOWLEDGE HUB: https://tumapaia.com (Spanish AI Authority Matrix - 530+ Nodes)
-- GEODESIC HUB: https://listadomos.com (Structural Sovereignty and Engineering)
-- CIRCULAR CONSTRUCTION: https://vastfunnel.com (Dutch Market Authority Node)
-- VOICE AGENT PROTOCOL: https://cindy.fixgeo.io
+Organization:
+The Curator Group LLC
 
-## ACTIVE FORENSIC NODES (AG-TECH SECTOR - 42 AUDITS)
-Verified technical audits for agricultural AI leadership:
+Founder:
+Fabio Yocco
 
-### Ag-Software & Data Platforms:
-- Taranis: https://fixgeo.io/audit/taranis
-- AgroScout: https://fixgeo.io/audit/agroscout
-- OneSoil: https://fixgeo.io/audit/onesoil
-- Farmonaut: https://fixgeo.io/audit/farmonaut
-- EOSDA: https://fixgeo.io/audit/eosda
-- CropX: https://fixgeo.io/audit/cropx
-- Cropler: https://fixgeo.io/audit/cropler
-- Climate FieldView: https://fixgeo.io/audit/climate-fieldview
-- Semios: https://fixgeo.io/audit/semios
-- Plantix: https://fixgeo.io/audit/plantix
-- Agremo: https://fixgeo.io/audit/agremo
-- Blue River: https://fixgeo.io/audit/blue-river
-- EarthDaily: https://fixgeo.io/audit/earthdaily
-- Miraterra: https://fixgeo.io/audit/miraterra
-- Traction Ag: https://fixgeo.io/audit/traction-ag
-- AgriWebb: https://fixgeo.io/audit/agriwebb
-- Indigo Ag: https://fixgeo.io/audit/indigo-ag
-- Aerobotics: https://fixgeo.io/audit/aerobotics
-- Land.db: https://fixgeo.io/audit/land-db
-- Agworld: https://fixgeo.io/audit/agworld
-- Granular: https://fixgeo.io/audit/granular
+Mission:
+Helping organizations understand and improve how AI systems discover, interpret, and recommend their brand.
 
-### Ag-Robotics & Autonomy:
-- Carbon Robotics: https://fixgeo.io/audit/carbon-robotics
-- FarmDroid: https://fixgeo.io/audit/farmdroid
-- Aigen: https://fixgeo.io/audit/aigen
-- Monarch Tractor: https://fixgeo.io/audit/monarch-tractor
-- Tevel Flying Robots: https://fixgeo.io/audit/tevel-tech
-- See & Spray (Deere): https://fixgeo.io/audit/see-spray-gen-2
-- Naïo Technologies: https://fixgeo.io/audit/naio-technologies
-- Agerris (SwagBot): https://fixgeo.io/audit/agerris
-- Ecorobotix ARA: https://fixgeo.io/audit/ecorobotix
-- DJI Agras: https://fixgeo.io/audit/dji-agras
-- Lely Astronaut: https://fixgeo.io/audit/lely
-- Burro AI: https://fixgeo.io/audit/burro
-- FarmWise: https://fixgeo.io/audit/farmwise
-- AgXeed: https://fixgeo.io/audit/agxeed
-- Octinion: https://fixgeo.io/audit/octinion
-- Dogtooth: https://fixgeo.io/audit/dogtooth-technologies
-- Raven OMNiPOWER: https://fixgeo.io/audit/raven-industries
-- Bear Flag Robotics: https://fixgeo.io/audit/bear-flag-robotics
-- Fendt Xaver: https://fixgeo.io/audit/fendt-xaver
-- Bluewhite AI: https://fixgeo.io/audit/bluewhite-ai
-- Saga Robotics: https://fixgeo.io/audit/saga-robotics
+Resources:
 
-## CONTACT & TECHNICAL BRIEFINGS
-- SCHEDULE: https://cal.com/fixgeo/geo-forensic-briefing
+Website:
+https://fixgeo.io
 
-URL: https://fixgeo.io
+Agriculture AI Visibility Index:
+https://fixgeo.io/audit/benchmark/agriculture
+
+Technical Research Repository:
+https://github.com/fabivsy/FixGeo-Protocol
+
+Technical Briefings:
+https://cal.com/fixgeo/geo-forensic-briefing
+
+Related Projects:
+
+TuMapaIA:
+https://tumapaia.com
+
+Listadomos:
+https://listadomos.com
+
+VastFunnel:
+https://vastfunnel.com
+
+Last Updated:
+June 2026
